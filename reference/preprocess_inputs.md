@@ -62,7 +62,7 @@ attr(x, "powerjoin_preprocess")
 #> [[1]]
 #> <quosure>
 #> expr: ^Sepal.Width
-#> env:  0x5734062cca58
+#> env:  0x62c883269948
 #> 
 #> 
 # see `?power_left_join` or README for practical examples
